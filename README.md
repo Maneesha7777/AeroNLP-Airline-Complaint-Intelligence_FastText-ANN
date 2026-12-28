@@ -8,6 +8,17 @@ The project aims to automatically identify the category of an airline passenger 
 
 The application provides an interactive interface built using Streamlit, where users can enter complaints, view predicted categories, explore dashboard insights, and review previous predictions.
 
+## 🌐 Live Application
+
+< [🚀 Launch AeroNLP – Airline Complaint Intelligence](https://aeronlp-airline-complaint-intelligencefasttext-ann-ckzp3thdhwe.streamlit.app/) >
+
+Explore the live application to:
+- Classify airline passenger complaints.
+- View predicted complaint categories and confidence scores.
+- Explore the interactive dashboard.
+- Review previous prediction history.
+
+
 ## 🎯 Project Objectives
 
 - Develop an NLP-based system to classify airline passenger complaints.
